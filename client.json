@@ -1,0 +1,27 @@
+{
+  "name": "Arbyl Cha",
+  "contactName": "Arbyl Cha",
+  "role": "One Tap. Instant Connect.",
+  "bio": "Hoppers?HAHAHAA",
+  "avatar": "./images/ArbylCha_Profile.jpg",
+  "phone": "+639701465203",
+  "phone2": "",
+  "email": "",
+  "branding": {
+    "tagline": "",
+    "accent": "#D4D4D8",
+    "initials": "AC",
+    "verified": false
+  },
+  "quickActions": ["call", "sms", "share"],
+  "links": [
+    {
+      "label": "Mobile",
+      "subtitle": "0970 146 5203",
+      "href": "tel:+639701465203",
+      "copy": "09701465203",
+      "icon": "phone"
+    }
+  ],
+  "gallery": []
+}
