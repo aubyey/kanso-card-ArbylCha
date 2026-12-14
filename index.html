@@ -52,7 +52,7 @@
         <div class="hero__top">
           <div class="avatar">
             <img id="avatarImg" alt="" hidden />
-            <div id="avatarFallback" class="avatar__fallback">RO</div>
+            <div id="avatarFallback" class="avatar__fallback">AC</div>
           </div>
 
           <div class="hero__id">
@@ -366,7 +366,10 @@
       const nameParts = fullName.split(/\s+/);
       const first = nameParts[0] || "";
       const last = nameParts.slice(1).join(" ");
-      const igLink = (c.links || []).find(l => l.icon === "instagram")?.href || "";
+      const primaryUrl = (c.links || []).find(l => l.icon === "facebook")?.href
+        || (c.links || []).find(l => l.icon === "instagram")?.href
+        || (c.links || []).find(l => l.icon === "tiktok")?.href
+        || "";
 
       const vcard = [
         "BEGIN:VCARD",
@@ -377,7 +380,7 @@
         c.phone ? `TEL;TYPE=CELL,VOICE:${c.phone}` : "",
         c.phone2 ? `TEL;TYPE=CELL,VOICE:${c.phone2}` : "",
         c.email ? `EMAIL;TYPE=INTERNET:${c.email}` : "",
-        igLink ? `URL:${igLink}` : "",
+        primaryUrl ? `URL:${primaryUrl}` : "",
         `NOTE:${c.bio || "Saved via KANSO Digital Card"}`,
         "END:VCARD"
       ].filter(Boolean).join("\r\n");

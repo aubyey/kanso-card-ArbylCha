@@ -13,8 +13,20 @@
     "initials": "AC",
     "verified": false
   },
-  "quickActions": ["call", "sms", "share"],
+  "quickActions": ["facebook", "tiktok", "call", "sms", "share"],
   "links": [
+    {
+      "label": "Facebook / Messenger",
+      "subtitle": "Arbyl Cha",
+      "href": "https://www.facebook.com/profile.php?id=61596887487419",
+      "icon": "facebook"
+    },
+    {
+      "label": "TikTok",
+      "subtitle": "@u_bylchhh",
+      "href": "https://www.tiktok.com/@u_bylchhh",
+      "icon": "tiktok"
+    },
     {
       "label": "Mobile",
       "subtitle": "0970 146 5203",
@@ -23,5 +35,10 @@
       "icon": "phone"
     }
   ],
-  "gallery": []
+  "gallery": [
+    "./images/ArbylCha1.jpg",
+    "./images/ArbylCha2.jpg",
+    "./images/ArbylCha3.jpg",
+    "./images/ArbylCha4.jpg"
+  ]
 }
